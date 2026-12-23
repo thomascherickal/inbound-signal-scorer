@@ -1,0 +1,188 @@
+{
+ "fresher": [
+  {
+   "topic": "Personal Brand & Learning Niche Definition",
+   "format": "LinkedIn Strategy Post",
+   "focus": "Defining an early career angle in {{k0}} using {{t0}}",
+   "action": "• Define your exact area of interest within {{k0}} from a fresh perspective.\n• Explain why you are pursuing this specific niche and how it aligns with modern trends.\n• Highlight your learning plan for mastering {{t0}} over the next 90 days."
+  },
+  {
+   "topic": "Setting up Proof of Work Sandbox",
+   "format": "Technical GitHub Repo Showcase",
+   "focus": "Building a localized sandbox environment for {{theme}} tasks",
+   "action": "• Create a clean public GitHub repository for your {{theme}} learning project.\n• Configure the sandbox environment using {{t0}} and document the steps clearly in the README.\n• Write a short LinkedIn post sharing the repository link and setup screenshots."
+  },
+  {
+   "topic": "Documenting Core Learning Breakthroughs",
+   "format": "Technical Guide & Sandbox Demo",
+   "focus": "Deconstructing how {{t1}} handles {{k1}} routines",
+   "action": "• Document a technical tutorial on how {{t1}} solves a specific {{k1}} problem.\n• Create a simple local code sandbox showcasing a working, runable demo.\n• Share the step-by-step tutorial as a high-value learning article on LinkedIn or Medium."
+  },
+  {
+   "topic": "Resolving Common Learner Pitfalls",
+   "format": "LinkedIn Breakdown Post",
+   "focus": "Tracking and overcoming typical configuration friction in {{k2}}",
+   "action": "• Pick a common error message or bug when working with {{k2}} setups.\n• Detail the exact debugging workflow you utilized to resolve this issue.\n• Share the diagnostic steps and screenshots to assist other developers entering the field."
+  },
+  {
+   "topic": "Replicating High-Performance Templates",
+   "format": "Interactive Engineering Cheat Sheet",
+   "focus": "Applying standard {{k3}} design pattern templates",
+   "action": "• Select a standard, industry-accepted design template for {{k3}}.\n• Replicate the implementation in your local environment using {{t2}}.\n• Create a single-page visual cheat sheet summarizing the configuration details."
+  },
+  {
+   "topic": "Developing a Small-Scale Showcase Project",
+   "format": "LinkedIn Video Demo & Code Showcase",
+   "focus": "Building an end-to-end small scale feature for {{theme}} workflows",
+   "action": "• Implement a minor but complete, functional {{theme}} application on your GitHub.\n• Record a 2-minute video walkthrough showing the active user interface and code flow.\n• Publish a post highlighting your code design decisions and your choice of {{t0}}."
+  },
+  {
+   "topic": "Analyzing Open Source Implementations",
+   "format": "Technical Review Article",
+   "focus": "Reviewing how major open source tools structure {{k4}}",
+   "action": "• Review the source code of a public open-source project utilizing {{k4}}.\n• Map out the directory structure and main data processing loops.\n• Share a breakdown of the architectural patterns you learned from reviewing the code."
+  },
+  {
+   "topic": "Basic Performance Benchmarking",
+   "format": "Benchmark Report & Performance Analysis",
+   "focus": "Measuring execution latencies of {{t3}} tasks",
+   "action": "• Set up a simple latency test for {{t3}} operations in your local sandbox.\n• Collect execution timing metrics under basic concurrent loads.\n• Publish the baseline benchmarks with a clear, visual chart comparison."
+  },
+  {
+   "topic": "Peer-to-Peer Networking & Niche Community Engagement",
+   "format": "LinkedIn Networking Outreach",
+   "focus": "Connecting with 5 mid-level engineers working actively on {{theme}}",
+   "action": "• Identify 5 mid-level professionals in your niche on LinkedIn.\n• Leave thoughtful, technical comments on their active posts.\n• Connect with them by sharing a useful tool or resource related to {{k0}}."
+  },
+  {
+   "topic": "Digital Portfolio Consolidation",
+   "format": "Interactive Notion Portfolio Deck",
+   "focus": "Structuring your 10-week proof-of-work achievements for recruiters",
+   "action": "• Consolidate all GitHub links, cheat sheets, and posts into a single Notion deck.\n• Add a professional summary emphasizing your learning rate and sandbox setups.\n• Publish the dashboard link on LinkedIn inviting recruiters and hiring managers for feedback."
+  }
+ ],
+ "management": [
+  {
+   "topic": "Strategic Brand & Leadership Positioning",
+   "format": "LinkedIn Thought Leadership Post",
+   "focus": "Aligning engineering delivery speed with core business value metrics",
+   "action": "• Define your organizational leadership style and technical roadmap focus.\n• Write a post analyzing how modern team design impacts software time-to-market.\n• Emphasize how you manage engineering bandwidth to drive business outcomes."
+  },
+  {
+   "topic": "High-Velocity Team Delivery Framework",
+   "format": "Process Playbook & Workspace Optimization",
+   "focus": "Minimizing sprint coordination overhead across cross-functional scopes",
+   "action": "• Document a sprint coordination playbook that eliminates team bottlenecks.\n• Configure automated ticket tracking rules in {{t0}} to flag blockers instantly.\n• Share the playbook guidelines with a post explaining its impact on shipping speed."
+  },
+  {
+   "topic": "Engineering Career Ladders & Mentorship Pipelines",
+   "format": "Leadership Template & Progression Scale",
+   "focus": "Designing career progression paths that retain top talent in {{parsedRole}}",
+   "action": "• Create a structured career ladder template specifically for {{parsedRole}} positions.\n• Outline technical and leadership competencies required for each rank.\n• Publish the template with a guide on accelerating junior engineers systematically."
+  },
+  {
+   "topic": "Technical Debt Sourcing & Budget Allocation",
+   "format": "Executive Stakeholder Proposal",
+   "focus": "Convincing business leaders to allocate engineering resources for refactoring",
+   "action": "• Draft a proposal template that translates system tech debt into clear financial risks.\n• Detail 5 key metrics showing how refactoring improves product delivery speed.\n• Share a post on managing stakeholder expectations when prioritizing system health."
+  },
+  {
+   "topic": "Vendor & Cloud Resource Cost Audit",
+   "format": "Executive Cost Sheet & Optimization Playbook",
+   "focus": "Slicing monthly operational staging and hosting costs by 40%",
+   "action": "• Create a cost audit cheat sheet for tracking server resource utilization.\n• Outline policies for auto-terminating idle developer sandbox setups.\n• Publish the executive summary showing the direct financial impact on the company."
+  },
+  {
+   "topic": "Recruitment Sourcing & Talent Pipeline Design",
+   "format": "Recruiting Playbook & Assessment Rubric",
+   "focus": "Designing interview loops that verify senior technical capabilities",
+   "action": "• Outline a modern, project-based interview sequence for target roles.\n• Design a balanced rubric for evaluating candidate performance objectively.\n• Share a post explaining why traditional algorithmic testing fails to measure true skill."
+  },
+  {
+   "topic": "Decoupled Team Topologies & Isolated Scopes",
+   "format": "Organizational Blueprint & Interface Decoupling",
+   "focus": "Eliminating cross-team dependency delays by restructuring team scopes",
+   "action": "• Define a decoupled team topology aligned to specific product services.\n• Map out communication interfaces and APIs between different teams.\n• Write a guide on reducing organizational friction through clear service ownership."
+  },
+  {
+   "topic": "Psychological Safety & Team Health Audits",
+   "format": "Culture Survey Playbook",
+   "focus": "Conducting team feedback audits to identify developer burnout and friction",
+   "action": "• Create an anonymous developer survey designed to measure team trust.\n• Outline clear guidelines for establishing collaborative post-mortems after incidents.\n• Publish a post on building highly resilient, high-trust engineering cultures."
+  },
+  {
+   "topic": "Strategic Warm Outreach & Recruiting Pipelines",
+   "format": "Executive Networking Strategy",
+   "focus": "Warming referral connections with 5 senior leaders inside target firms",
+   "action": "• Connect with 5 engineering executives and hiring directors in your network.\n• Engage in technical dialogues on organizational design and team scaling.\n• Exchange insights on how modern tools are accelerating engineering delivery."
+  },
+  {
+   "topic": "Executive Leadership Portfolio Deck",
+   "format": "Interactive Notion Portfolio Deck",
+   "focus": "Structuring your 10-week engineering management achievements for hiring managers",
+   "action": "• Consolidate all playbooks, career ladders, and proposal templates into a Notion deck.\n• Highlight your expertise in boosting team velocity and scaling systems.\n• Share a showcase graphic on LinkedIn inviting executive search teams to connect."
+  }
+ ],
+ "professional": [
+  {
+   "topic": "Advanced Personal Brand & Niche Authority Alignment",
+   "format": "LinkedIn Strategy Post",
+   "focus": "Establishing authority as a leading {{parsedRole}} in {{k0}} using {{t0}}",
+   "action": "• Optimize your LinkedIn profile headline using high-intent recruiter keywords.\n• Write a detailed post explaining your exact target area in {{k0}}.\n• Share an advanced design decision that highlights your specialized expertise."
+  },
+  {
+   "topic": "Enterprise-Scale Architecture Sandbox",
+   "format": "Technical GitHub Repo Showcase",
+   "focus": "Decoupling integration bottlenecks in high-volume {{theme}} workflows",
+   "action": "• Launch a robust, fully documented GitHub repository showing an enterprise sandbox.\n• Implement clean architecture patterns using {{t0}} and {{t1}}.\n• Write a step-by-step post describing the data model and directory schema."
+  },
+  {
+   "topic": "Latency & Thread-Locking Diagnostic Case Study",
+   "format": "Deep-Dive System Diagnostics Breakdown",
+   "focus": "Tracking and resolving concurrency or latency leaks in {{k1}}",
+   "action": "• Detail a diagnostic study of resolving a microsecond latency leak in {{k1}}.\n• Explain the debugging methodology and trace logs used to identify the lock.\n• Present a clear pre- vs post-optimization benchmark chart."
+  },
+  {
+   "topic": "FinOps Cost Audit & Edge Optimization Guides",
+   "format": "Interactive Engineering Cheat Sheet",
+   "focus": "Slicing production compute and database hosting budgets by 40%",
+   "action": "• Write a detailed sheet outlining 5 parameter adjustments in {{t2}} to prevent resource idling.\n• Share the direct business savings with clear percentage indicators.\n• Publish a post demonstrating how optimization drives bottom-line profitability."
+  },
+  {
+   "topic": "Highly Resilient Multi-Region DNS Failover",
+   "format": "Architecture Blueprint",
+   "focus": "Building active-active multi-region failover protocols with zero data loss",
+   "action": "• Document a system architecture that implements active-active redundancy.\n• Configure automated DNS health routing using {{t3}} and {{k2}} vaults.\n• Explain how split-brain routing conflicts are resolved programmatically."
+  },
+  {
+   "topic": "Automated Security Auditing & Compliance Pipelines",
+   "format": "Technical Tutorial & Pipeline Audit",
+   "focus": "Mitigating software vulnerability loops using strict {{k3}} compliance rules",
+   "action": "• Set up automated SAST and dependency vulnerability audits in your sandbox.\n• Custom-tune validation rules to fail builds containing high-severity warnings.\n• Share a post showing how this saves hours of manual security remediation."
+  },
+  {
+   "topic": "Decoupled Event-Driven Topologies",
+   "format": "Engineering Architecture Review",
+   "focus": "Resolving synchronization lag in decoupled high-throughput systems",
+   "action": "• Build a working demo of an event-driven system using {{t0}} event bridges.\n• Configure message replay buffers and dead-letter queues to prevent data loss.\n• Write a guide on handling out-of-order event consumption under high load."
+  },
+  {
+   "topic": "Advanced Analytical Telemetry Dashboards",
+   "format": "Dashboard Guide & Sandbox Demo",
+   "focus": "Capturing high-fidelity system traces and filtering verbose telemetry noise",
+   "action": "• Configure a telemetry dashboard capturing execution logs in your sandbox.\n• Structure indexing layers to support ultra-fast diagnostic queries.\n• Publish the sandbox configuration files with steps to spin up the dashboard."
+  },
+  {
+   "topic": "Hidden Job Market Warm Referral Pipelines",
+   "format": "Warm Outreach Playbook & Peer Audits",
+   "focus": "Establishing low-latency trust channels inside 10 target companies",
+   "action": "• Identify 10 high-growth target companies.\n• Warmly connect with 5 senior engineering contacts in your niche.\n• Offer a free 15-minute diagnostic systems audit of their active pipelines.\n• Share insights on key technology choices and performance standards with target advocates."
+  },
+  {
+   "topic": "Inbound Recruiter Telemetry Hub Launch",
+   "format": "Interactive Notion Portfolio Deck",
+   "focus": "Consolidating all 10 weeks of high-value professional deliverables",
+   "action": "• Consolidate all code links, performance benchmarks, and plans into a Notion deck.\n• Highlight your expertise in handling enterprise-scale systems and cost audit savings.\n• Share a showcase graphic on LinkedIn inviting hiring managers to check your live dashboard."
+  }
+ ]
+}

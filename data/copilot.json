@@ -1,0 +1,116 @@
+{
+ "templates": {
+  "fresher": [
+   "• Documenting my first deep-dive into [Theme] as a final-year student — here's what nobody tells you at university.\n• Built a small proof-of-concept using [Tool0] and immediately hit a [Keyword0] wall that took three days to untangle.\n• Wrote up the exact fix so the next learner doesn't lose three days like I did.\n• Learning in public is the fastest way to grow — and the fastest way to get noticed by the right people.\n• If you're hiring a curious, hands-on [Role] who documents everything, let's connect!",
+   "• Week 4 of learning [Tool0]: my biggest misconception about [Keyword0] and how it nearly broke my demo project.\n• Rebuilt the core module from scratch after realising the tutorial I followed skipped the hard parts of [Theme].\n• The rewrite took 6 hours — the lesson it delivered is worth 6 months of classroom time.\n• Sharing the annotated GitHub commit so other students can shortcut the same painful loop.\n• Actively looking for my first [Role] role. My learning pace is my strongest signal — let's talk!",
+   "• I just completed my first end-to-end [Theme] project using [Tool0] and [Tool1] — entirely self-directed.\n• Three things I got wrong on my first attempt that the documentation doesn't warn you about.\n• The breakthrough came when I stopped copying examples and started reading [Keyword0] source code directly.\n• Published the full project on GitHub with a detailed README so anyone can fork and learn from it.\n• Open to grad-level [Role] opportunities. My project portfolio is live — feedback welcome!",
+   "• Honest reflection: six months into learning [Theme] seriously, here's where I'm genuinely struggling.\n• [Keyword0] and [Keyword1] interact in ways that beginner tutorials almost never explain clearly.\n• I built a test harness using [Tool0] to force myself to understand both concepts before moving on.\n• Sharing my study framework because I know other students are hitting the exact same wall.\n• Seeking my first [Role] internship or graduate role. Let's connect if my learning approach resonates!",
+   "• Built a weekend project: a lightweight [Theme] pipeline using only free-tier [Tool0] — here's the architecture.\n• Kept the whole thing under 200 lines of code by letting [Keyword0] handle the heavy lifting.\n• Discovered two quirks that aren't in any beginner guide — documented both in the repo wiki.\n• Side projects built under constraints teach you more than guided tutorials — here's the evidence.\n• Looking for a [Role] graduate role where I can keep building at this pace. Let's talk!",
+   "• Reading week experiment: can a student replicate a production-grade [Theme] setup on a laptop? Spoiler: yes.\n• Used [Tool0] to simulate distributed behaviour locally and hit a [Keyword0] race condition on day one.\n• Spent an entire day on the fix — but I now understand [Keyword1] better than most job descriptions require.\n• Wrote the incident as a learning log because documenting failure teaches faster than celebrating success.\n• Actively job-searching as a [Role]. My GitHub shows my growth curve — I'd love your feedback!",
+   "• Compared three beginner [Theme] approaches so you don't have to make the same choice blind.\n• [Tool0] won for local development; [Tool1] won for anything that needs to scale past a single machine.\n• The real lesson: choosing a tool before understanding your constraints is the most common student mistake.\n• Article includes a decision matrix you can actually use for your own [Keyword0] projects.\n• Hoping to bring this research mindset into my first [Role] position. Open to opportunities!",
+   "• My university capstone used [Tool0] for [Theme] — and the production version would need a completely different approach.\n• The gap between academic examples and real [Keyword0] constraints is enormous — and nobody warned us.\n• I mapped the exact differences so future students know what to study beyond the syllabus.\n• This is the article I wished existed when I started. I hope it saves someone else six months.\n• Actively seeking my first [Role] role. Let's connect if you're building teams that value this kind of thinking.",
+   "• I failed my first technical interview question about [Keyword0] in [Theme] — here's what I learned.\n• Spent the following week rebuilding my mental model of [Tool0] from the ground up.\n• The second attempt went completely differently — and I documented every step of the revision process.\n• Failure only wastes time if you don't extract the lesson and share it with the next person in line.\n• Looking for a [Role] entry-level role where growth is measured, not just assumed. Let's connect!",
+   "• Six months of building [Theme] projects with [Tool0]: the skills I actually gained vs. what I expected.\n• [Keyword0] and [Keyword2] turned out to be the most valuable things I practiced — not the flashy features.\n• My final project is live, tested, and documented to a standard I'd be proud to present in any interview.\n• The habit of writing up every project is what separates the candidates who get callbacks from those who don't.\n• Seeking a [Role] position where I can keep building at this rate. My portfolio is ready — let's talk!"
+  ],
+  "professional": [
+   "• Refactored core [Theme] pipelines under realistic concurrent load — here's what the profiler revealed.\n• Integrated [Tool0] with custom [Keyword0] rules to bypass the out-of-the-box defaults that caused thread starvation.\n• Reduced P95 latency from 480ms to 65ms and reclaimed 35% of monthly infrastructure spend.\n• The fix was architectural, not infrastructural — adding more compute would have masked the root cause indefinitely.\n• Actively exploring senior [Role] opportunities. If you're building systems at scale, let's connect.",
+   "• Audited a production [Theme] system using [Tool0] — found three hidden bottlenecks the monitoring dashboard never surfaced.\n• Custom-tuned [Keyword0] configurations and memory allocations to cut costs by 42% without touching the application layer.\n• Result: the engineering team now trusts the telemetry instead of firefighting on instinct.\n• Demonstrating that infrastructure efficiency is a direct profit-and-loss line item, not a technical nicety.\n• Seeking [Role] roles where this kind of forensic systems thinking is valued. Inbox is open.",
+   "• Eliminated a class of production outages by decoupling [Theme] service layers with [Tool0] event bridges.\n• The old approach took 4 minutes to spin up new nodes; the new topology handles triple peak load with zero cold-start delay.\n• Maintained 99.99% availability across 6 months of continuous deployment — zero rollback incidents.\n• Resilience engineering is about removing single points of failure before they become post-mortems.\n• Exploring [Role] opportunities where resilient design is the standard, not the exception. Let's talk.",
+   "• Diagnosed a thread-locking bottleneck in a high-volume [Theme] cluster using [Tool0] and [Keyword0] tracing filters.\n• Isolated the root cause in under 20 minutes — a mismatched connection pool config nobody had documented.\n• Fixed the issue, wrote the runbook, and trained the on-call team on the diagnostic pattern.\n• True senior engineering is the ability to teach the diagnosis, not just apply the fix.\n• Looking for a [Role] position where technical depth and knowledge transfer are both rewarded. Let's connect.",
+   "• Cut 40% of codebase complexity by resolving [Keyword0] conflicts at the configuration layer — not the application layer.\n• Leveraged [Tool0] inside tightly optimised [Tool1] environments to eliminate the boilerplate that had slowed the team for months.\n• Search query performance improved by 85% and developer onboarding time dropped by two weeks.\n• Clean systems stay clean when you fix the root cause instead of wrapping problems in abstraction.\n• Exploring [Role] opportunities where code quality is a first-class engineering priority. Message me.",
+   "• Pre-fetched active datasets in high-traffic [Theme] pipelines with [Tool0] — eliminated cache-miss spikes entirely.\n• Page load times dropped to under 200ms across all regions. Data compliance boundaries held firm throughout the migration.\n• The key insight: caching strategy should be designed at the data model layer, not bolted on after the fact.\n• Proving how [Keyword0] systems design is a direct driver of user retention and business revenue.\n• Open to [Role] positions where performance engineering sits close to product decisions. Let's talk.",
+   "• Automated the entire [Theme] release loop with [Tool0] custom templates — zero human intervention from commit to staging.\n• Reclaimed 12 engineering hours per week across a four-person team. Deployment confidence went from anxious to routine.\n• Every code change is now parsed, security-scanned, and environment-validated before any human reviews it.\n• Automation ROI is measured in recovered engineering hours and in production incidents that never happen.\n• Seeking a [Role] role where automation culture is already established — or where I can help build it. Let's connect.",
+   "• Built a real-time observability platform for [Theme] workloads using [Tool0] — surfaced a memory leak in [Keyword0] loops.\n• The leak had been causing daily restarts for four months. The entire investigation took 90 minutes once the right telemetry was in place.\n• Stabilised uptime at 99.99% across the following quarter. Zero restarts, zero midnight alerts.\n• Data-driven engineering means the dashboard tells you what's wrong before the customer does.\n• Let's connect if you're hiring a [Role] who builds visibility into systems before they fail.",
+   "• Published a rigorous comparison of [Tool0] vs. legacy platforms for high-throughput [Theme] workloads.\n• Custom setup delivered a 5x improvement in transaction speed at one-third the infrastructure cost.\n• The analysis included production traffic replay, not just synthetic benchmarks — the results held under real load.\n• Technical leadership is knowing which tradeoffs are worth making and being able to defend them with data.\n• Seeking a senior [Role] role where engineering decisions are made on evidence. Let's talk.",
+   "• Deployed [Tool0] on edge nodes to eliminate centralised database round-trips in latency-sensitive [Theme] tasks.\n• The architecture shift reduced average response time by 78% and removed a single point of failure from the critical path.\n• Implemented advanced [Keyword0] access control at the edge layer — security hardened, not compromised.\n• Edge-first architecture is where the next wave of performance gains lives. Most teams haven't made the move yet.\n• Exploring [Role] roles at the frontier of distributed systems design. Let's connect and compare notes."
+  ],
+  "management": [
+   "• The hidden cost of technical debt in [Theme] isn't the code — it's the strategic decisions you can't make because the platform can't support them.\n• Led an architectural review that mapped three years of [Keyword0] shortcuts to their current business impact.\n• The remediation roadmap we produced unlocked two product initiatives the team had blocked for 18 months.\n• Platform health is a leadership responsibility, not an engineering task. Most executives don't know their debt load.\n• Open to [Role] conversations at the intersection of technical strategy and business outcomes. Let's connect.",
+   "• Restructured a [Theme] engineering organisation from feature teams to platform teams — here's what the transition actually looked like.\n• Using [Tool0] metrics, we identified that 60% of engineering capacity was absorbed by coordination overhead, not value delivery.\n• Six months after the restructure: deployment frequency tripled, incident rate halved, and attrition dropped to near zero.\n• Organisational design is a technical decision. Treating it as a people-management question is the most expensive mistake leaders make.\n• Exploring [Role] opportunities where engineering leadership and organisational design are inseparable. Let's talk.",
+   "• Why the [Keyword0] conversation in most executive teams is 18 months behind what the engineering floor is already living.\n• Facilitated a board-level briefing on [Theme] strategy and watched the penny drop in real time.\n• The gap isn't capability — it's translation. Engineers speak systems; executives speak outcomes. Bridging that gap is leadership.\n• Published a plain-language framework for [Keyword1] governance that non-technical stakeholders can actually use to make decisions.\n• Seeking [Role] roles where technical credibility and executive communication are both required. Let's connect.",
+   "• Three years into building [Theme] capability from scratch: the organisational patterns that actually compound vs. the ones that plateau.\n• [Tool0] gave us the observability we needed; [Keyword0] culture gave us the discipline to act on what we saw.\n• The teams that scaled fastest were the ones that invested in internal documentation before they felt ready.\n• Leadership at this level isn't about knowing the answer — it's about building the system that produces the answer reliably.\n• Open to conversations about [Role] leadership at scale. My track record is public — let's talk.",
+   "• The [Keyword0] maturity model I use to assess engineering organisations before joining as a leader.\n• Five dimensions, each with observable signals at three maturity levels — no surveys, no self-assessment bias.\n• I've used this framework to diagnose six organisations. The correlation with business performance is striking.\n• Sharing the full model publicly because the industry needs a common language for engineering excellence, not just vanity metrics.\n• Exploring [Role] executive opportunities where this kind of rigour is valued and expected. Let's connect.",
+   "• Contrary opinion: most [Theme] transformation programmes fail because they start with technology, not with the operating model.\n• Spent a year embedding [Tool0] as a capability rather than a tool — the distinction matters more than most leaders realise.\n• The teams that stuck with it did so because the [Keyword0] culture was right, not because the tooling was superior.\n• Technology strategy is 20% tool selection and 80% change management. Most roadmaps get that ratio exactly backwards.\n• Seeking [Role] roles where I can apply this integrated leadership model. Let's compare perspectives.",
+   "• Built a [Theme] Centre of Excellence from zero to 40 practitioners in 18 months — here's the operating model.\n• [Tool0] standardisation came first; [Keyword0] community of practice came second. Both were essential and in that order.\n• The CoE now handles architecture reviews, vendor assessments, and internal training — freeing senior leaders for strategic work.\n• Scaling expertise is a different problem from scaling headcount. Most organisations try to solve the former by doing the latter.\n• Exploring [Role] opportunities at the strategic leadership level. Let's connect if this model resonates.",
+   "• The board asked me to explain why [Keyword0] in [Theme] was a strategic priority, not a technical preference.\n• Built a one-page business case that connected [Tool0] investment to three material risk reductions the CFO could price.\n• The investment was approved in the first conversation — no second meeting, no committee review.\n• Engineering leaders who can translate technical risk into financial language become irreplaceable strategic partners.\n• Open to [Role] conversations at the C-suite and board level. Let's talk about what value looks like at your organisation.",
+   "• Published my framework for evaluating [Theme] vendor proposals without being sold to — 12 criteria, all measurable.\n• Most vendor scorecards measure features. This one measures fit: cultural, operational, and strategic.\n• Applied it to six [Tool0] evaluations over two years. Zero post-implementation regrets. One saved acquisition.\n• Procurement rigour is a leadership skill. The organisations that do it well have fewer expensive surprises.\n• Seeking [Role] roles where vendor strategy and build-vs-buy decisions are genuinely complex. Let's connect.",
+   "• A framework for knowing when [Theme] is a leadership problem vs. an engineering problem — and why mixing them up is costly.\n• [Keyword0] failures that look like technical gaps are almost always governance failures in disguise.\n• Three diagnostic questions I ask every engineering leader I advise, and what the answers tell me about the real bottleneck.\n• Sharing this publicly because the industry desperately needs leaders who can see both layers simultaneously.\n• Exploring [Role] advisory and executive roles. Let's connect if this resonates with a challenge you're facing."
+  ]
+ },
+ "formats": {
+  "fresher": [
+   "Learning Journal Post",
+   "Tutorial Write-up",
+   "GitHub Project Showcase",
+   "Honest Reflection Post",
+   "Weekend Build Log",
+   "Study Log Post",
+   "Tool Comparison Post",
+   "Capstone Write-up",
+   "Failure Debrief Post",
+   "Portfolio Summary"
+  ],
+  "professional": [
+   "LinkedIn Case Study",
+   "Technical Deep-Dive",
+   "Architecture Breakdown",
+   "Diagnostic Post",
+   "Code Quality Essay",
+   "Performance Engineering Post",
+   "Automation Playbook",
+   "Observability Post",
+   "Benchmark Analysis",
+   "Edge Architecture Guide"
+  ],
+  "management": [
+   "Strategic Opinion Piece",
+   "Leadership Essay",
+   "Executive Briefing",
+   "Organisation Design Post",
+   "Maturity Framework",
+   "Contrarian Take",
+   "Centre of Excellence Guide",
+   "Board-Level Business Case",
+   "Vendor Strategy Framework",
+   "Leadership Framework"
+  ]
+ },
+ "lengths": {
+  "fresher": [
+   "Est. article: 600 words",
+   "Est. article: 900 words",
+   "Est. article: 800 words",
+   "Est. article: 700 words",
+   "Est. article: 750 words",
+   "Est. article: 650 words",
+   "Est. article: 1,000 words",
+   "Est. article: 850 words",
+   "Est. article: 700 words",
+   "Est. article: 1,100 words"
+  ],
+  "professional": [
+   "Est. article: 1,200 words",
+   "Est. article: 1,800 words",
+   "Est. article: 1,400 words",
+   "Est. article: 1,000 words",
+   "Est. article: 1,300 words",
+   "Est. article: 1,100 words",
+   "Est. article: 1,500 words",
+   "Est. article: 1,200 words",
+   "Est. article: 2,000 words",
+   "Est. article: 1,600 words"
+  ],
+  "management": [
+   "Est. article: 1,400 words",
+   "Est. article: 2,000 words",
+   "Est. article: 1,200 words",
+   "Est. article: 1,800 words",
+   "Est. article: 1,600 words",
+   "Est. article: 1,300 words",
+   "Est. article: 2,200 words",
+   "Est. article: 1,500 words",
+   "Est. article: 1,700 words",
+   "Est. article: 2,400 words"
+  ]
+ }
+}

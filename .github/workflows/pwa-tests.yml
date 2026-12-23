@@ -14,5 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: if [ -f package-lock.json ]; then npm ci; fi
+      - run: npm ci
+      - run: npm run check:lines
       - run: npm run test:coverage

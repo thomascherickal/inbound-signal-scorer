@@ -1,0 +1,14 @@
+{
+ "fresher": {
+  "avg": 38,
+  "top": 58
+ },
+ "professional": {
+  "avg": 46,
+  "top": 67
+ },
+ "management": {
+  "avg": 52,
+  "top": 73
+ }
+}

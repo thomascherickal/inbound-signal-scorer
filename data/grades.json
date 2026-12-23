@@ -1,0 +1,22 @@
+{
+ "F": {
+  "title": "F — Invisible",
+  "desc": "A recruiter searching your target role would not find you. You are not in the game yet. Priority is establishing a public digital signal."
+ },
+ "D": {
+  "title": "D — Passive",
+  "desc": "You exist online but generate no inbound signal. Recruiters landing on your profile are not impressed enough to take action."
+ },
+ "C": {
+  "title": "C — Emerging",
+  "desc": "You are building presence. Early recruiter signals are possible. Consistency and distinct positioning are your key gaps."
+ },
+ "B": {
+  "title": "B — Visible",
+  "desc": "Recruiters find you organically. Some inbound contact is arriving. Optimise the specific pillars holding you back."
+ },
+ "A": {
+  "title": "A — Magnetic",
+  "desc": "You are running the inbound system at scale. Inbound is your primary channel. Protect the consistency that got you here."
+ }
+}

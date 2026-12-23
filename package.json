@@ -4,6 +4,10 @@
   "description": "Score your LinkedIn inbound signals and see what to change to attract offers.",
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js"
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-include='js/core/*.js' --test-coverage-include='js/score/*.js' --test-coverage-include='js/copilot/*.js' --test-coverage-include='js/screens/*.js' --test-coverage-include='js/report/*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js",
+    "check:lines": "node tools/check-lines.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
   }
 }
