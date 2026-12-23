@@ -1,6 +1,6 @@
 /* Offline support for Inbound Readiness Scorer: the app shell is cached on install, pages load network-first, assets stale-while-revalidate. */
-const CACHE = 'inbound-scorer-v1';
-const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = 'inbound-scorer-v2';
+const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "js/core/data.js", "js/core/state.js", "js/core/toast.js", "js/core/session.js", "js/core/boot.js", "js/score/scoring.js", "js/score/priority-actions.js", "js/copilot/context.js", "js/copilot/calendar.js", "js/copilot/posts.js", "js/copilot/cards.js", "js/copilot/render.js", "js/copilot/handlers.js", "js/screens/chrome.js", "js/screens/navigation.js", "js/screens/pillar-parts.js", "js/screens/pillar-card.js", "js/screens/interactions.js", "js/screens/calculate.js", "js/screens/dashboard.js", "js/screens/action-lookup.js", "js/screens/action-card.js", "js/screens/roadmap-card.js", "js/screens/reeval-modal.js", "js/screens/history.js", "js/screens/history-chart.js", "js/report/plan-pdf.js", "js/report/report-doc.js", "js/report/report.js", "data/actions.json", "data/benchmarks.json", "data/calendar.json", "data/copilot.json", "data/grades.json", "data/palettes.json", "data/pillars.json", "data/roles.json", "data/styles.json"];
 const STATIC_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'cdn.tailwindcss.com', 'unpkg.com'];
 
 self.addEventListener('install', (event) => {

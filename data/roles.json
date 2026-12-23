@@ -1,0 +1,962 @@
+{
+ "AI/ML Engineer": {
+  "theme": "Model fine-tuning, training pipelines, and custom quantization neural architectures",
+  "keywords": [
+   "Transformer optimization",
+   "Retrieval-Augmented Generation",
+   "Vector databases",
+   "Model quantization",
+   "Weights & Biases"
+  ],
+  "tools": [
+   "PyTorch",
+   "Hugging Face",
+   "vLLM / SGLang",
+   "Weights & Biases"
+  ],
+  "retrieved": [
+   "Fine-tuning local small language models on budget hardware: my empirical findings",
+   "Latency optimization tips for massive embeddings pipelines in production"
+  ],
+  "suggested": [
+   "The hidden memory bottleneck in LoRA fine-tuning workflows",
+   "Quantization deep-dive: how we saved 60% in GPU serving expenses",
+   "Vector lookup latency optimization for real-time applications",
+   "GPU utilization audits: tracking thread idling in parallel processing networks",
+   "Building robust safety guards to prevent prompt injection overhead",
+   "The scaling dilemma: when to fine-tune vs when to expand context pools",
+   "Data clean-up pipelines: automated noise elimination techniques",
+   "Evaluating open-source model configurations for low-power deployments",
+   "Model evaluation benchmarks: establishing internal capability checks",
+   "The future of edge ML: running 8B parameter models on modern devices"
+  ]
+ },
+ "Cloud Architect": {
+  "theme": "Scalable cloud networks, immutable infrastructure, and multi-region failovers",
+  "keywords": [
+   "Terraform blueprint",
+   "FinOps optimization",
+   "Multi-region cloud",
+   "DNS failovers",
+   "Zero-Trust Mesh"
+  ],
+  "tools": [
+   "Terraform",
+   "Kubernetes",
+   "AWS Route53",
+   "HashiCorp Vault"
+  ],
+  "retrieved": [
+   "Multi-region cloud failover strategies: why active-active is worth the overhead",
+   "Isolating network security layers inside massive corporate microservices architectures"
+  ],
+  "suggested": [
+   "The horizontal scaling trap: why pre-allocation wastes 40% of cloud budget",
+   "Architecting active-active multi-region failover protocols with zero data loss",
+   "Zero-Trust network architecture: resolving routing latencies in private subnets",
+   "Automated Terraform linting: preventing provisioning security slips",
+   "FinOps deep-dive: identifying resource leaks in staging environments",
+   "Serverless scaling bottlenecks: solving cold-start latencies in production",
+   "Secure credential vault management: eliminating cleartext leakage risks",
+   "Multi-cloud vs single-provider: strategic trade-offs for high-growth firms",
+   "Data compliance blueprints: setting up regional storage boundaries",
+   "Immutable infrastructure paradigms: automating image builds on high-trust hardware"
+  ]
+ },
+ "Data Scientist": {
+  "theme": "High-value predictive modeling, experimental causal inferences, and real-time streaming regressions",
+  "keywords": [
+   "Causal inference",
+   "Feature Store",
+   "Model drift",
+   "Hyperparameter search",
+   "Outliers robustness"
+  ],
+  "tools": [
+   "Python",
+   "scikit-learn",
+   "Pandas",
+   "MLflow"
+  ],
+  "retrieved": [
+   "Moving past basic correlation: advanced causal inference workflows",
+   "Performance comparisons: loading datasets 5x faster using custom feature stores"
+  ],
+  "suggested": [
+   "Addressing unbalanced target classes in high-stakes conversion models",
+   "Causal inference vs correlation: building highly defensible metric models",
+   "Inference pipelines: caching features to reduce lookup latencies to sub-10ms",
+   "A/B testing pitfalls: adjusting variance bounds in dynamic environments",
+   "Automated model drift tracking: triggering training cycles on performance drops",
+   "Hyperparameter search optimization: using advanced pruning algorithms",
+   "Data lineage tracking: establishing verifiable compliance routes",
+   "Model explainability techniques: making complex ensembles transparent to stakeholders",
+   "Real-time streaming features: handling out-of-order logs in active regressions",
+   "Advanced regression frameworks: evaluating model robustness against outliers"
+  ]
+ },
+ "DevOps Engineer": {
+  "theme": "High-throughput continuous delivery pipelines, custom container engines, and automated rollback triggers",
+  "keywords": [
+   "GitOps deployment",
+   "Multi-stage builds",
+   "Canary routing",
+   "Alert dampening",
+   "Pod autoscaling"
+  ],
+  "tools": [
+   "Docker",
+   "Kubernetes",
+   "GitLab CI",
+   "Prometheus"
+  ],
+  "retrieved": [
+   "Designing high-reliability deployment pipelines with automated rollback states",
+   "Container size reduction techniques: my experiences with multi-stage builds"
+  ],
+  "suggested": [
+   "Optimizing Docker build stages to slash pipeline compile latencies in half",
+   "Building highly resilient automated rollback loops triggered by live metrics",
+   "Managing microsecond container startup latencies across massive service meshes",
+   "Mitigating security vulnerabilities inside continuous integration base images",
+   "Designing declarative GitOps reconciliation triggers to prevent local mutations",
+   "Standardizing horizontal pod autoscaling parameters to prevent container thrashing",
+   "Managing dynamic environment configurations safely across decoupled staging servers",
+   "Centralized log aggregation: structuring telemetry indexes for ultra-fast queries",
+   "Continuous delivery compliance: generating automated audit trials on code changes",
+   "Edge orchestration paradigms: managing distributed server fleets with minimal connectivity"
+  ]
+ },
+ "Full-Stack Developer": {
+  "theme": "Low-latency REST/GraphQL APIs, responsive user experiences, and microservices databases",
+  "keywords": [
+   "SQL optimization",
+   "Bundle splitting",
+   "Offline-first",
+   "Rate limiting",
+   "GraphQL mesh"
+  ],
+  "tools": [
+   "React",
+   "Node.js",
+   "GraphQL",
+   "PostgreSQL"
+  ],
+  "retrieved": [
+   "Eschewing slow ORM queries: high-performance index writing for modern databases",
+   "Dynamic pre-fetching algorithms: accelerating web application load speeds"
+  ],
+  "suggested": [
+   "Eliminating duplicate N+1 database queries to speed up server response cycles",
+   "Designing offline-first client application layers with automated local storage recovery",
+   "Mitigating bundle sizes through code splitting and tree shaking optimizations",
+   "Building robust rate limiting and DDoS protection filters at the application root",
+   "Strategic API design: contrasting REST endpoints against high-context GraphQL meshes",
+   "Optimizing rendering performance: avoiding high repaint costs in massive DOM layouts",
+   "Implementing state machine architectures to prevent invalid transactional UI views",
+   "Real-time event synchronization: resolving data collision bottlenecks across active clients",
+   "Building highly accessible interface layouts complying with strict global accessibility standards",
+   "Telemetry integrations: tracking core web vitals in production to drive UI quality"
+  ]
+ },
+ "Cybersecurity Engineer": {
+  "theme": "System security checking, identity authorization systems, and automated vulnerability scanning",
+  "keywords": [
+   "OAuth audits",
+   "SAST pipelines",
+   "Stack overflow exploit",
+   "Vulnerability scoring",
+   "Cryptographic storage"
+  ],
+  "tools": [
+   "OWASP",
+   "Snyk",
+   "Burp Suite",
+   "HashiCorp Vault"
+  ],
+  "retrieved": [
+   "Strengthening identity verification pathways to eliminate access overhead risks",
+   "Automated security scans: detecting critical dependency bugs in deployment pipelines"
+  ],
+  "suggested": [
+   "Mitigating stack overflow exploit vectors using robust compiler memory protection",
+   "Securing decentralized microservice networks through strict zero-trust credential rules",
+   "Auditing active package dependencies to discover custom supply chain security risks",
+   "Designing highly secure session authorization layers resisting advanced side-channel attacks",
+   "Automated vulnerability scoring: prioritizing threat resolutions through runtime metrics",
+   "Constructing secure cryptographic storage engines compliant with advanced regional data laws",
+   "Mitigating client-side script injection risks through strict resource allocation policies",
+   "Establishing automated penetration testing frameworks inside localized build pipelines",
+   "Secure network architectures: design patterns for isolating critical internal database systems",
+   "Continuous security compliance: auto-generating high-trust security reports for stakeholders"
+  ]
+ },
+ "Product Manager": {
+  "theme": "Data-driven product discovery, rapid feature iterations, and outcome-oriented specs",
+  "keywords": [
+   "Value metrics",
+   "Prototype validation",
+   "Agile backlog",
+   "User onboarding",
+   "Telemetry analysis"
+  ],
+  "tools": [
+   "Mixpanel",
+   "Jira",
+   "Figma",
+   "Amplitude"
+  ],
+  "retrieved": [
+   "Outcome-oriented roadmap planning: defining success through user metric improvements",
+   "Rapid prototype validation: how we tested high-value feature hypotheses in 3 days"
+  ],
+  "suggested": [
+   "Eliminating product feature bloat by applying strict usage data audits",
+   "Designing highly effective user onboarding flows driven by interactive step cards",
+   "Mitigating coordination drag by aligning development sprint backlogs to high-level outcomes",
+   "Building data-driven customer feedback loops translating raw logs into actionable specs",
+   "Strategic product discovery: identifying high-value market voids before writing code",
+   "Optimizing feature adoption rates: utilizing targeted in-app tooltip triggers",
+   "Measuring product-market fit metrics through precise customer retention cohort audits",
+   "Prioritizing technical debt resolutions: building reliable systems with low service lag",
+   "Conducting competitive feature matrices: spotting product differentiation gaps in real-time",
+   "Defining high-fidelity product specifications to eliminate engineering communication gaps"
+  ]
+ },
+ "Solutions Architect": {
+  "theme": "Enterprise integration topologies, decoupled system architectures, and reliable migration blueprints",
+  "keywords": [
+   "Decoupled Event",
+   "Data Transformation",
+   "Identity Federations",
+   "Schema migrations",
+   "Asynchronous processing"
+  ],
+  "tools": [
+   "Kafka",
+   "Okta",
+   "Apigee",
+   "AWS EventBridge"
+  ],
+  "retrieved": [
+   "Decoupling legacy system dependencies through robust event-driven topologies",
+   "High-efficiency data transformation gateways: resolving enterprise API bottlenecks"
+  ],
+  "suggested": [
+   "Resolving synchronization lag in decoupled high-throughput database systems",
+   "Designing enterprise integration pipelines with automated message replay buffers",
+   "Mitigating data transformation overhead through optimized serialization formats",
+   "Building highly secure identity validation gateways across multi-tenant SaaS environments",
+   "Strategic database design: contrasting distributed microservices against monolithic data setups",
+   "Optimizing system scalability: applying reliable asynchronous processing queues",
+   "Implementing zero-downtime schema migrations: safe strategies for global web apps",
+   "Enterprise compliance blueprints: automating high-security data tracking layers",
+   "Managing third-party API dependencies safely through resilient retry patterns",
+   "Design patterns for enterprise scale: balancing operational simplicity with performance"
+  ]
+ },
+ "Data Engineer": {
+  "theme": "High-volume data pipelines, structured data warehouses, and parallel ETL architectures",
+  "keywords": [
+   "Parallel streaming",
+   "Warehouse partitioning",
+   "Data quality schema",
+   "Change Data Capture",
+   "DAG scheduling"
+  ],
+  "tools": [
+   "Apache Spark",
+   "Airflow",
+   "Snowflake",
+   "dbt"
+  ],
+  "retrieved": [
+   "Architecting high-volume parallel streaming data pipelines: a practical guide",
+   "Reducing data query execution costs through target partitioning models"
+  ],
+  "suggested": [
+   "Optimizing streaming join latencies across high-velocity database clusters",
+   "Building highly reliable automated self-healing ETL pipelines with state tracking",
+   "Mitigating data schema drift conflicts inside dynamic raw collection endpoints",
+   "Designing highly efficient data warehouse compression architectures for cold storage",
+   "Strategic pipeline design: choosing between real-time stream processing and batched ETLs",
+   "Reducing storage utilization costs by automating dynamic table pruning",
+   "Implementing Change Data Capture systems without impacting live production transaction speeds",
+   "Data governance protocols: auditing sensitive information access logs automatically",
+   "Managing orchestrator workloads safely: resolving DAG scheduling bottlenecks under load",
+   "High-speed data loading techniques: optimizing bulk ingestion speeds for analytical databases"
+  ]
+ },
+ "UX/UI Designer": {
+  "theme": "High-contrast user interfaces, interactive component systems, and design accessibility audits",
+  "keywords": [
+   "Design component",
+   "Usability interaction",
+   "Accessibility standards",
+   "Color configurations",
+   "Layout shifts"
+  ],
+  "tools": [
+   "Figma",
+   "Storybook",
+   "Axe Accessibility",
+   "Framer"
+  ],
+  "retrieved": [
+   "Building highly consistent and scalable enterprise UI design systems",
+   "Eliminating mobile page user friction: key interaction patterns to avoid"
+  ],
+  "suggested": [
+   "Optimizing design component naming schemas to accelerate developer handoff cycles",
+   "Designing highly intuitive dark-mode color configurations optimized for text contrast",
+   "Mitigating layout shifts during high-volume screen state updates in complex UIs",
+   "Building interactive visual feedback widgets confirming successful backend state changes",
+   "Strategic layout design: choosing between linear flex paths and advanced grid decks",
+   "Optimizing user conversion rates: styling checkout components for trust and clarity",
+   "Conducting inclusive UX audits: verifying keyboard navigation routes in dynamic modals",
+   "Establishing visual hierarchy rules: creating layouts that scan beautifully on small devices",
+   "Mitigating visual noise: strategies for designing minimal and high-density dashboard cards",
+   "Implementing premium micro-interactions that elevate brand feel"
+  ]
+ },
+ "Engineering Manager": {
+  "theme": "High-velocity team operations, structured career path blueprints, and technical debt strategies",
+  "keywords": [
+   "Delivery metrics",
+   "Skill evaluations",
+   "Technical debt",
+   "Developer surveys",
+   "Coordination overhead"
+  ],
+  "tools": [
+   "Jira",
+   "Linear",
+   "Lattice",
+   "Glean"
+  ],
+  "retrieved": [
+   "Measuring team velocity through outcome-oriented metrics: a manager's retrospect",
+   "Strategic mentorship pipelines: accelerating individual contributor skills systematically"
+  ],
+  "suggested": [
+   "Eliminating developer sprint coordination overhead through highly isolated system scopes",
+   "Designing highly effective engineering career path ladders that retain premium talent",
+   "Mitigating pipeline bottlenecks by automating manual testing and code linting",
+   "Building psychologically safe team environments driving collaborative software design",
+   "Strategic technical debt planning: convincing stakeholders to allocate refactoring budget",
+   "Optimizing code review feedback speeds: setting up automated PR diagnostic metrics",
+   "Managing remote engineering team alignment across divergent timezone boundaries",
+   "Measuring software reliability: structuring target metrics around system uptime and SLA breaches",
+   "Designing technical interview pipelines that measure true senior problem-solving capacities",
+   "Preventing developer burnout: strategies for managing high-capacity sprint deliveries calmly"
+  ]
+ },
+ "Prompt/LLM Engineer": {
+  "theme": "Structured prompt templates, automated validation harnesses, and LLM output parsing",
+  "keywords": [
+   "Prompt structure",
+   "Output validators",
+   "Iteration evaluations",
+   "Cache hits",
+   "Hallucinations logic"
+  ],
+  "tools": [
+   "LangGraph / MCP",
+   "Gemini & OpenAI APIs",
+   "Hugging Face",
+   "Arize Phoenix"
+  ],
+  "retrieved": [
+   "Writing production-grade prompt templates: techniques for enforcing strict JSON schemas",
+   "Building automated evaluation rigs to validate model output accuracy at scale"
+  ],
+  "suggested": [
+   "Eliminating prompt hallucinations using advanced multi-turn parsing systems",
+   "Designing high-reliability automated evaluation tests for dynamic prompt templates",
+   "Mitigating model processing latency through targeted input prompt optimization",
+   "Building secure guardrails to prevent system prompt extraction attacks in live chat",
+   "Strategic model selection: choosing the right model tier for cost and speed",
+   "Optimizing prompt cache hits: organizing static context blocks before dynamic inputs",
+   "Implementing programmatic output parsers: resolving JSON formatting errors automatically",
+   "Conducting systematic parameter search: finding optimal temperature bounds for LLM tasks",
+   "Designing complex chain-of-thought instructions that guide model reasoning reliably",
+   "Model fine-tuning data prep: curating high-trust prompt-response pairs for specific domains"
+  ]
+ },
+ "Content Writer/Strategist": {
+  "theme": "High-value content marketing pipelines, conversion-oriented copy, and multi-channel plans",
+  "keywords": [
+   "Search-optimized",
+   "Copywriting guides",
+   "Reuse architectures",
+   "Editorial schedules",
+   "Voice metrics"
+  ],
+  "tools": [
+   "Semrush",
+   "WordPress",
+   "HubSpot",
+   "Google Analytics"
+  ],
+  "retrieved": [
+   "Developing highly structured content marketing strategies that generate sales pipeline",
+   "The art of writing clear technical copy: how to simplify complex system descriptions"
+  ],
+  "suggested": [
+   "Eliminating generic writing styles by establishing distinct technical voice metrics",
+   "Designing highly effective content editorial schedules that keep writers aligned",
+   "Mitigating search ranking drops by structuring articles with semantic header schemas",
+   "Building highly engaging case study outlines that show clear technical problem solving",
+   "Strategic content repurposing: converting deep guides into highly engaging post threads",
+   "Optimizing email copy conversion: styling headlines for maximum open rates",
+   "Conducting exhaustive content audits: spotting and updating stale technical resource links",
+   "Establishing clear editorial guidelines: setting formatting standards for writers",
+   "Measuring content marketing ROI: tracking user conversions down the sales funnel",
+   "Designing lead magnet content assets that capture high-trust professional details"
+  ]
+ },
+ "Technical Writer": {
+  "theme": "Comprehensive public documentation, developer onboarding guides, and dynamic API references",
+  "keywords": [
+   "Documentation hubs",
+   "API references",
+   "Quality checks",
+   "Onboarding guides",
+   "Redocly tools"
+  ],
+  "tools": [
+   "Markdown",
+   "Mintlify / GitBook",
+   "OpenAPI",
+   "ReadMe"
+  ],
+  "retrieved": [
+   "Designing public documentation architectures that reduce customer support tickets",
+   "Building interactive code guides: how to write tutorials that compile and run"
+  ],
+  "suggested": [
+   "Eliminating outdated information from public documentation through continuous updates",
+   "Designing highly effective developer onboarding guides that reduce time-to-first-commit",
+   "Mitigating document readability bottlenecks: applying strict style guidelines to tutorials",
+   "Building interactive API playgrounds that allow live server queries in the browser",
+   "Strategic documentation planning: analyzing search analytics to find missing help topics",
+   "Optimizing code snippet presentation: rendering syntax highlighting and copy buttons cleanly",
+   "Conducting exhaustive document structure reviews: improving page navigation routes",
+   "Establishing translation guidelines: managing multi-language documentation assets systematically",
+   "Measuring document utility metrics: analyzing page help surveys to guide revisions",
+   "Designing visual system diagrams that explain complex distributed architectures clearly"
+  ]
+ },
+ "Book Author": {
+  "theme": "High-impact narrative design, exhaustive chapter outline structures, and marketing strategies",
+  "keywords": [
+   "Chapter blueprints",
+   "Pacing frameworks",
+   "Marketing funnels",
+   "Editing cycles",
+   "Outline planning"
+  ],
+  "tools": [
+   "Scrivener",
+   "Vellum",
+   "Google Docs",
+   "Mailchimp"
+  ],
+  "retrieved": [
+   "Structuring non-fiction books for maximum reader engagement: a tactical framework",
+   "Building viral pre-launch marketing pipelines for technical publications"
+  ],
+  "suggested": [
+   "Eliminating book writing bottlenecks through highly structured outline planning",
+   "Designing highly effective book chapters that keep readers turning pages",
+   "Mitigating narrative dry spots by injecting real-world professional anecdotes",
+   "Building early reviewer communities that provide feedback on drafts in progress",
+   "Strategic self-publishing: navigating pricing configurations and distribution channels",
+   "Optimizing book cover designs to attract target professional audiences",
+   "Conducting thorough source checks: verifying technical citations and references",
+   "Establishing high-speed writing routines: setting up manageable daily word targets",
+   "Measuring launch campaign conversions: tracking traffic flows to active pre-order pages",
+   "Designing companion software tools that expand book content into interactive apps"
+  ]
+ },
+ "AI Graphic Designer": {
+  "theme": "Generative vector assets, automated design templates, and high-fidelity product styling",
+  "keywords": [
+   "Generative pipelines",
+   "Template systems",
+   "Contrast profiles",
+   "Micro-animations",
+   "Visual branding"
+  ],
+  "tools": [
+   "Midjourney v7",
+   "Flux",
+   "Figma",
+   "Photoshop"
+  ],
+  "retrieved": [
+   "Integrating AI-generative tools inside professional corporate design systems",
+   "Eliminating design inconsistency: standardizing style guidelines for team assets"
+  ],
+  "suggested": [
+   "Optimizing generative asset pipelines to slash graphic delivery times in half",
+   "Designing highly engaging social media graphic templates with dynamic data layers",
+   "Mitigating color rendering profiles inconsistencies across print and digital media",
+   "Building scalable vector component systems that developers can easily style",
+   "Strategic asset creation: choosing between raster illustrations and flexible vectors",
+   "Optimizing conversion graphics: styling promotional banners for maximum visual draw",
+   "Conducting inclusive asset audits: verifying visual accessibility thresholds",
+   "Establishing visual branding rules: maintaining consistent aesthetic voices in graphics",
+   "Mitigating visual noise: strategies for designing clean and minimal infographics",
+   "Implementing premium visual micro-interactions that elevate brand feel"
+  ]
+ },
+ "AI Artist": {
+  "theme": "Generative art concepts, localized model fine-tuning, and interactive visual installations",
+  "keywords": [
+   "Art fine-tuning",
+   "Canvas installations",
+   "Render pipeline",
+   "Generation rules",
+   "Aesthetic reviews"
+  ],
+  "tools": [
+   "Flux / ComfyUI",
+   "Runway Gen-4",
+   "Veo / Sora",
+   "TouchDesigner"
+  ],
+  "retrieved": [
+   "Fine-tuning localized generative models on custom artistic style datasets",
+   "Designing reactive art installations that bridge client inputs with render nodes"
+  ],
+  "suggested": [
+   "Eliminating rendering latency bottlenecks during high-resolution art generation",
+   "Designing highly engaging generative art series with consistent thematic motifs",
+   "Mitigating style drift variations across large-scale dynamic generative collections",
+   "Building custom post-processing pipelines that elevate generative raw outputs",
+   "Strategic artistic direction: balancing model autonomy with strict artistic control",
+   "Optimizing generative prompt vocabularies to consistently yield high-value details",
+   "Conducting exhaustive aesthetic reviews: spot-checking compositions for focal balance",
+   "Establishing hardware acceleration benchmarks: optimizing local generation speeds",
+   "Measuring community engagement: analyzing viewer metrics in interactive installations",
+   "Designing generative companion tools that allow users to co-create custom prints"
+  ]
+ },
+ "AI Musician": {
+  "theme": "Generative audio pipelines, dynamic audio tracks, and automated scoring systems",
+  "keywords": [
+   "Audio models",
+   "Soundtrack generation",
+   "Audio processing",
+   "Composition rules",
+   "Frequency audits"
+  ],
+  "tools": [
+   "Suno AI",
+   "Udio",
+   "Ableton Live",
+   "Lyria / ElevenLabs Audio"
+  ],
+  "retrieved": [
+   "Integrating generative audio pipelines inside real-time interactive software applications",
+   "Eliminating harmonic instability: standardizing style guidelines for music models"
+  ],
+  "suggested": [
+   "Optimizing audio generation pipelines to slash track rendering times in half",
+   "Designing highly engaging soundtrack templates with dynamic instrumentation layers",
+   "Mitigating dynamic range compression variations across different user output devices",
+   "Building modular audio component files that developers can easily integrate",
+   "Strategic musical direction: choosing between synthesized loops and generative structures",
+   "Optimizing sound designs for UX: styling notification cues for high utility and low annoyance",
+   "Conducting exhaustive frequency audits: verifying audio balance across listening setups",
+   "Establishing local render benchmarks: accelerating track generation on target servers",
+   "Measuring user retention metrics: analyzing dynamic music impacts on app engagement",
+   "Designing music composition companion tools that co-create user themes in real-time"
+  ]
+ },
+ "Project Manager": {
+  "theme": "Agile project tracking, dynamic resource planning, and stakeholder communication channels",
+  "keywords": [
+   "Project velocity",
+   "Capability assessments",
+   "Bottleneck mitigation",
+   "Stakeholder reports",
+   "Schedules alignment"
+  ],
+  "tools": [
+   "Asana",
+   "Jira",
+   "MS Project",
+   "Smartsheet"
+  ],
+  "retrieved": [
+   "Outcome-oriented project tracking: defining progress through milestone completions",
+   "Risk mitigation in critical paths: how to identify and resolve blockers early"
+  ],
+  "suggested": [
+   "Eliminating project delivery coordination overhead by establishing clean scopes",
+   "Designing highly effective project schedules that align disparate cross-functional teams",
+   "Mitigating delivery timeline drops through proactive resource allocation modeling",
+   "Building high-trust project status updates that translate complex steps into metrics",
+   "Strategic project discovery: defining clear project outcomes before commencing work",
+   "Optimizing task tracking systems: structuring project boards for maximum scannability",
+   "Conducting exhaustive risk assessments: identifying system vulnerability paths early",
+   "Establishing clear team communication rules: setting update cadences for writers",
+   "Measuring campaign conversions: tracking user traffic down to active sign-up flows",
+   "Designing project companion documents that keep cross-functional stakeholders aligned"
+  ]
+ },
+ "Sales Professional": {
+  "theme": "High-value enterprise sales pipelines, outcome-driven pitches, and relationship equity",
+  "keywords": [
+   "Product pitches",
+   "Pipeline tracking",
+   "Expansion strategies",
+   "Outreach campaigns",
+   "Demo conversions"
+  ],
+  "tools": [
+   "Salesforce",
+   "HubSpot",
+   "LinkedIn Sales Navigator",
+   "Gong"
+  ],
+  "retrieved": [
+   "Quantitative sales presentation strategies: pitching business value instead of features",
+   "Resilient account expansion frameworks: standardizing growth inside key accounts"
+  ],
+  "suggested": [
+   "Eliminating sales pipeline bottleneck drops through targeted customer qualification",
+   "Designing highly effective outreach messaging sequences that yield 25% reply rates",
+   "Mitigating customer negotiation friction by shifting focus to total business impact",
+   "Building high-value case study resources demonstrating empirical customer success",
+   "Strategic customer segment discovery: identifying premium corporate accounts early",
+   "Optimizing demo conversions: structuring sales presentations for high user engagement",
+   "Conducting exhaustive account reviews: identifying system integration voids in clients",
+   "Establishing clear post-sale handoff checklists: managing client expectations systematically",
+   "Measuring sales campaign ROI: analyzing customer acquisition costs against deal sizes",
+   "Designing collaborative value assessment tools that validate client savings post-sale"
+  ]
+ },
+ "Marketing Manager": {
+  "theme": "Data-driven user acquisition, multi-channel marketing campaigns, and brand growth",
+  "keywords": [
+   "Acquisition funnels",
+   "Content campaigns",
+   "Brand differentiation",
+   "Retention audit",
+   "Ad spend"
+  ],
+  "tools": [
+   "Google Ads",
+   "HubSpot",
+   "Buffer",
+   "Meta Ads Manager"
+  ],
+  "retrieved": [
+   "Optimizing user acquisition performance: tracking conversions down the funnel",
+   "Unified brand positioning blueprints: maintaining consistency across channels"
+  ],
+  "suggested": [
+   "Eliminating conversion bottleneck drops inside high-volume landing page forms",
+   "Designing highly engaging multi-channel ad copy sequences that convert users",
+   "Mitigating customer acquisition cost spikes through organic social content engines",
+   "Building data-driven brand positioning strategies that differentiate products",
+   "Strategic audience void discovery: finding high-intent user keywords early",
+   "Optimizing promotional email conversions: styling headers for maximum open rates",
+   "Conducting comprehensive ad spend audits: shifting budgets to top channels",
+   "Establishing clear brand style guides: maintaining design consistency in marketing",
+   "Measuring campaign metrics: tracking dynamic traffic loops from click to conversion",
+   "Designing promotional companion guides that capture high-trust professional details"
+  ]
+ },
+ "HR Manager": {
+  "theme": "Systematic talent sourcing, employee onboarding pathways, and high-trust work cultures",
+  "keywords": [
+   "Talent sourcing",
+   "Onboarding pathways",
+   "Evaluation matrices",
+   "Culture health",
+   "Candidate selection"
+  ],
+  "tools": [
+   "Workday",
+   "BambooHR",
+   "LinkedIn Recruiter",
+   "Lattice"
+  ],
+  "retrieved": [
+   "Sourcing top talent systematically: a guide to profile signal tracking",
+   "Accelerating time-to-productivity: designing highly effective onboarding routes"
+  ],
+  "suggested": [
+   "Eliminating candidate selection overhead by automating baseline screen checks",
+   "Designing highly effective employee retention programs driven by clear paths",
+   "Mitigating team coordination friction by structuring clear cross-functional guidelines",
+   "Building data-driven performance feedback loops that support team growth",
+   "Strategic workplace discovery: identifying talent gaps before initiating searches",
+   "Optimizing job description listings: styling postings to attract premium talent",
+   "Conducting exhaustives team surveys: identifying and resolving internal friction points",
+   "Establishing high-trust company guidelines: setting company communication standards",
+   "Measuring recruitment campaign ROI: tracking conversion rates down to active hires",
+   "Designing employee companion portals that centralize documentation and resources"
+  ]
+ },
+ "Financial Analyst": {
+  "theme": "Outcome-driven forecasting models, strategic scenario comparisons, and cost optimization spreadsheets",
+  "keywords": [
+   "Scenario comparisons",
+   "Expense tracking",
+   "Economic models",
+   "Budgeting schedules",
+   "Valuation models"
+  ],
+  "tools": [
+   "Excel",
+   "Tableau",
+   "Bloomberg",
+   "Anaplan"
+  ],
+  "retrieved": [
+   "Developing dynamic financial forecasting models for high-growth tech firms",
+   "Exposing hidden operational leaks: comprehensive system cost audits in practice"
+  ],
+  "suggested": [
+   "Eliminating budget tracking bottlenecks through structured ledger automation",
+   "Designing highly effective margin optimization plans that boost profitability",
+   "Mitigating system hosting expense spikes through proactive scaling cost modeling",
+   "Building data-driven business valuation models that support funding rounds",
+   "Strategic corporate development: evaluating market growth parameters early",
+   "Optimizing pricing configurations: modeling tiered subscription yields cleanly",
+   "Conducting exhaustive audit reviews: identifying asset depreciation profiles",
+   "Establishing clear treasury policies: managing cash flow reserves systematically",
+   "Measuring corporate finance KPIs: tracking capital allocation metrics over time",
+   "Designing financial reporting decks that translate complex metrics into graphics"
+  ]
+ },
+ "Customer Success Manager": {
+  "theme": "Customer retention engines, customer onboarding pathways, and high-trust account expansions",
+  "keywords": [
+   "Customer onboarding",
+   "Health evaluations",
+   "Expansion strategies",
+   "Advocate networks",
+   "Retention dashboards"
+  ],
+  "tools": [
+   "Gainsight",
+   "Zendesk",
+   "HubSpot",
+   "ChurnZero"
+  ],
+  "retrieved": [
+   "Onboarding customers systematically: a blueprint for rapid value realization",
+   "Proactive churn mitigation: tracking customer usage health metrics in practice"
+  ],
+  "suggested": [
+   "Eliminating customer support ticketing bottlenecks by building dynamic help hubs",
+   "Designing highly effective customer health dashboards that predict renewal risks",
+   "Mitigating customer onboarding drop-offs through interactive product checklists",
+   "Building high-value customer case study resources showing empirical business ROI",
+   "Strategic product feedback loops: translating user issues into product specifications",
+   "Optimizing customer review cadences: structuring strategic account reviews for high yield",
+   "Conducting exhaustive customer journey audits: identifying usability friction points",
+   "Establishing clear client handoff checklists: managing support escalations systematically",
+   "Measuring customer success ROI: tracking renewal rates against operational costs",
+   "Designing customer companion portals that centralize account resources and files"
+  ]
+ },
+ "AI Agent Engineer": {
+  "theme": "Autonomous multi-agent orchestration, MCP tool integration, and deterministic agent evaluation harnesses",
+  "keywords": [
+   "Multi-agent workflows",
+   "Model Context Protocol",
+   "Tool-use reliability",
+   "Agentic evals",
+   "Context engineering"
+  ],
+  "tools": [
+   "Google ADK",
+   "LangGraph",
+   "MCP SDK",
+   "Arize Phoenix"
+  ],
+  "retrieved": [
+   "Designing deterministic tool-calling loops that never get stuck in infinite retries",
+   "Context engineering in late 2026: why memory architecture beats prompt length"
+  ],
+  "suggested": [
+   "Eliminating agentic loop failures through bounded state graphs and explicit fallback paths",
+   "Designing production MCP servers with strict schema validation and least-privilege scopes",
+   "Mitigating context window bloat in long-running multi-agent research workflows",
+   "Building automated trajectory evaluation harnesses to score tool-use accuracy before deploy",
+   "Strategic agent routing: pairing fast frontier models with specialized reasoning tiers",
+   "Optimizing parallel subagent fan-out to cut end-to-end orchestration latency by 60%",
+   "Implementing human-in-the-loop approval gates for high-impact autonomous write actions",
+   "Conducting agentic failure post-mortems: tracing silent hallucinations across tool calls",
+   "Establishing cost-per-task telemetry dashboards for autonomous enterprise agent fleets",
+   "Designing sandboxed execution environments for code-generating autonomous agents"
+  ]
+ },
+ "AI Product Manager": {
+  "theme": "Eval-driven product discovery, agentic UX patterns, and AI unit economics governance",
+  "keywords": [
+   "Eval-driven development",
+   "Agentic UX",
+   "Model unit economics",
+   "Latency budgets",
+   "Human-in-the-loop"
+  ],
+  "tools": [
+   "Braintrust",
+   "Linear",
+   "Figma",
+   "Amplitude"
+  ],
+  "retrieved": [
+   "Why traditional PRDs fail for non-deterministic AI features—and how golden eval sets replace them",
+   "Designing trust-calibrated agentic interfaces that show provenance without overwhelming users"
+  ],
+  "suggested": [
+   "Replacing static feature specs with golden evaluation datasets for AI product launches",
+   "Designing transparent agentic UX patterns that earn user trust on autonomous actions",
+   "Mitigating margin erosion by modeling token unit economics and prompt cache hit rates",
+   "Building continuous feedback loops that turn production user corrections into eval cases",
+   "Strategic build-vs-buy decisions: when to fine-tune open weights vs route to frontier APIs",
+   "Optimizing perceived latency in reasoning-heavy products with progressive streaming states",
+   "Conducting pre-launch red-team reviews with engineering and legal before GA releases",
+   "Establishing clear confidence thresholds and graceful degradation paths for AI workflows",
+   "Measuring real AI adoption: separating novelty trial spikes from sustained workflow retention",
+   "Defining cross-functional AI governance scorecards for enterprise procurement teams"
+  ]
+ },
+ "MLOps / LLMOps Engineer": {
+  "theme": "High-throughput inference serving, GPU cluster orchestration, and continuous LLM observability",
+  "keywords": [
+   "Inference optimization",
+   "GPU orchestration",
+   "LLM observability",
+   "Eval CI/CD",
+   "KV-cache routing"
+  ],
+  "tools": [
+   "vLLM",
+   "Kubernetes",
+   "OpenTelemetry",
+   "Weights & Biases"
+  ],
+  "retrieved": [
+   "Cutting LLM serving costs by 55% using prefix-aware KV-cache routing in production",
+   "Building zero-regression eval CI/CD gates that block degraded prompts before merge"
+  ],
+  "suggested": [
+   "Optimizing time-to-first-token (TTFT) with continuous batching and prefix caching",
+   "Designing multi-region GPU autoscaling policies that survive sudden inference traffic spikes",
+   "Mitigating silent model drift by running automated nightly eval suites on live traces",
+   "Building unified OpenTelemetry tracing pipelines for multi-step RAG and agent calls",
+   "Strategic quantization trade-offs: benchmarking FP8 vs INT4 accuracy across domain tasks",
+   "Optimizing cold-start container weights loading for serverless GPU inference pools",
+   "Implementing shadow deployments to compare candidate models on live production traffic",
+   "Conducting GPU utilization audits to eliminate idle VRAM across shared inference clusters",
+   "Establishing automated fallback routing across model providers during API rate-limit events",
+   "Designing reproducible model registries linking dataset snapshots, weights, and eval scores"
+  ]
+ },
+ "AI Safety & Governance Specialist": {
+  "theme": "Automated red-teaming, regulatory AI compliance, and runtime guardrail architecture",
+  "keywords": [
+   "Red-teaming",
+   "AI governance",
+   "Guardrail pipelines",
+   "Prompt injection defense",
+   "Model risk audits"
+  ],
+  "tools": [
+   "NIST AI RMF",
+   "Garak",
+   "NeMo Guardrails",
+   "Credo AI"
+  ],
+  "retrieved": [
+   "Operationalizing EU AI Act and NIST AI RMF controls without slowing engineering velocity",
+   "Defending enterprise agents against indirect prompt injection across untrusted documents"
+  ],
+  "suggested": [
+   "Eliminating indirect prompt injection vectors in enterprise RAG and browser-use agents",
+   "Designing tiered AI risk classification matrices aligned with global regulatory frameworks",
+   "Mitigating sensitive PII leakage through low-latency runtime input/output guardrails",
+   "Building continuous automated red-teaming pipelines that run on every model upgrade",
+   "Strategic vendor due diligence: auditing third-party AI tools for data residency and retention",
+   "Optimizing audit trail logging for high-stakes automated decisions in regulated industries",
+   "Conducting bias and fairness stress tests across demographic slices before production rollout",
+   "Establishing incident response playbooks specifically for autonomous agent misbehavior",
+   "Measuring guardrail precision vs recall to prevent false positives from breaking user workflows",
+   "Designing executive AI governance dashboards that translate model risk into business terms"
+  ]
+ },
+ "Platform Engineer": {
+  "theme": "Internal Developer Platforms, self-service golden paths, and developer experience telemetry",
+  "keywords": [
+   "Internal Developer Platform",
+   "Golden paths",
+   "Developer experience",
+   "Self-service infra",
+   "Platform FinOps"
+  ],
+  "tools": [
+   "Backstage",
+   "Crossplane",
+   "Kubernetes",
+   "Argo CD"
+  ],
+  "retrieved": [
+   "Treating your Internal Developer Platform as a product: measuring adoption, not ticket counts",
+   "Building self-service golden paths that cut new microservice onboarding from 2 weeks to 15 minutes"
+  ],
+  "suggested": [
+   "Eliminating infrastructure ticket queues with declarative self-service platform templates",
+   "Designing golden paths that bake security, observability, and FinOps into every new service",
+   "Mitigating developer cognitive load by unifying CI/CD, secrets, and previews in one portal",
+   "Building automated ephemeral preview environments spun up on every pull request",
+   "Strategic platform adoption: winning engineering teams through UX rather than top-down mandates",
+   "Optimizing Kubernetes multi-tenancy with policy-as-code guardrails and namespace quotas",
+   "Conducting quarterly developer experience surveys paired with DORA and SPACE telemetry",
+   "Establishing automated drift detection and self-healing reconciliation via Crossplane",
+   "Measuring platform ROI by tracking onboarding time and deployment frequency improvements",
+   "Designing composable infrastructure modules that scale cleanly across hybrid cloud estates"
+  ]
+ },
+ "Forward-Deployed Engineer (FDE)": {
+  "theme": "Customer-embedded AI prototyping, rapid enterprise integration, and production deployment sprints",
+  "keywords": [
+   "Embedded engineering",
+   "Rapid prototyping",
+   "Enterprise integration",
+   "Production sprints",
+   "Value realization"
+  ],
+  "tools": [
+   "Python / TypeScript",
+   "Docker",
+   "Cursor / Antigravity",
+   "Snowflake / APIs"
+  ],
+  "retrieved": [
+   "From zero to production in 14 days: how forward-deployed teams ship inside complex enterprises",
+   "Bridging messy legacy enterprise data with modern AI workflows without waiting on a 6-month rewrite"
+  ],
+  "suggested": [
+   "Eliminating enterprise pilot purgatory by shipping production-grade MVPs in week one",
+   "Designing resilient integration adapters that connect modern AI pipelines to legacy ERPs",
+   "Mitigating scope creep during customer-embedded sprints with daily outcome demos",
+   "Building reusable deployment blueprints that turn bespoke client work into core product features",
+   "Strategic stakeholder alignment: translating executive KPIs into concrete technical milestones",
+   "Optimizing discovery workshops to uncover hidden data quality blockers on day one",
+   "Conducting rapid security and VPC architecture reviews to accelerate enterprise sign-off",
+   "Establishing clean handoff documentation and runbooks so client teams own operations post-launch",
+   "Measuring forward-deployed impact through time-to-value and expansion revenue metrics",
+   "Designing modular evaluation harnesses tailored to each enterprise customer's domain data"
+  ]
+ }
+}

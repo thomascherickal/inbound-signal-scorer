@@ -1,0 +1,208 @@
+{
+ "wp": [
+  {
+   "border": "rgba(96,176,96,0.4)",
+   "bg": "#0b120b",
+   "badge": "rgba(96,176,96,0.18)",
+   "badgeTx": "#7dd87d",
+   "left": "#60b060"
+  },
+  {
+   "border": "rgba(80,144,192,0.4)",
+   "bg": "#0a0e14",
+   "badge": "rgba(80,144,192,0.18)",
+   "badgeTx": "#7ab8e8",
+   "left": "#5090c0"
+  },
+  {
+   "border": "rgba(201,168,76,0.45)",
+   "bg": "#12100a",
+   "badge": "rgba(201,168,76,0.18)",
+   "badgeTx": "#e8c97a",
+   "left": "#c9a84c"
+  },
+  {
+   "border": "rgba(176,96,192,0.4)",
+   "bg": "#100b12",
+   "badge": "rgba(176,96,192,0.18)",
+   "badgeTx": "#d88de8",
+   "left": "#b060c0"
+  },
+  {
+   "border": "rgba(192,112,80,0.4)",
+   "bg": "#120d0a",
+   "badge": "rgba(192,112,80,0.18)",
+   "badgeTx": "#e8a07a",
+   "left": "#c07050"
+  },
+  {
+   "border": "rgba(80,192,176,0.4)",
+   "bg": "#0a1211",
+   "badge": "rgba(80,192,176,0.18)",
+   "badgeTx": "#7ae8d8",
+   "left": "#50c0b0"
+  },
+  {
+   "border": "rgba(192,80,96,0.4)",
+   "bg": "#120a0c",
+   "badge": "rgba(192,80,96,0.18)",
+   "badgeTx": "#e87a8a",
+   "left": "#c05060"
+  },
+  {
+   "border": "rgba(96,144,80,0.4)",
+   "bg": "#0b110a",
+   "badge": "rgba(96,144,80,0.18)",
+   "badgeTx": "#8ec87a",
+   "left": "#609050"
+  },
+  {
+   "border": "rgba(160,128,80,0.4)",
+   "bg": "#110f0a",
+   "badge": "rgba(160,128,80,0.18)",
+   "badgeTx": "#d4b07a",
+   "left": "#a08050"
+  },
+  {
+   "border": "rgba(80,112,192,0.4)",
+   "bg": "#0a0c14",
+   "badge": "rgba(80,112,192,0.18)",
+   "badgeTx": "#7a9ae8",
+   "left": "#5070c0"
+  }
+ ],
+ "cal": [
+  {
+   "border": "rgba(96,176,96,0.45)",
+   "bg": "rgba(96,176,96,0.07)",
+   "accent": "#60b060",
+   "label": "rgba(96,176,96,0.18)",
+   "labelTx": "#7dd87d"
+  },
+  {
+   "border": "rgba(80,144,192,0.45)",
+   "bg": "rgba(80,144,192,0.07)",
+   "accent": "#5090c0",
+   "label": "rgba(80,144,192,0.18)",
+   "labelTx": "#7ab8e8"
+  },
+  {
+   "border": "rgba(201,168,76,0.50)",
+   "bg": "rgba(201,168,76,0.07)",
+   "accent": "#c9a84c",
+   "label": "rgba(201,168,76,0.18)",
+   "labelTx": "#e8c97a"
+  },
+  {
+   "border": "rgba(176,96,192,0.45)",
+   "bg": "rgba(176,96,192,0.07)",
+   "accent": "#b060c0",
+   "label": "rgba(176,96,192,0.18)",
+   "labelTx": "#d88de8"
+  },
+  {
+   "border": "rgba(192,112,80,0.45)",
+   "bg": "rgba(192,112,80,0.07)",
+   "accent": "#c07050",
+   "label": "rgba(192,112,80,0.18)",
+   "labelTx": "#e8a07a"
+  },
+  {
+   "border": "rgba(80,192,176,0.45)",
+   "bg": "rgba(80,192,176,0.07)",
+   "accent": "#50c0b0",
+   "label": "rgba(80,192,176,0.18)",
+   "labelTx": "#7ae8d8"
+  },
+  {
+   "border": "rgba(192,80,96,0.45)",
+   "bg": "rgba(192,80,96,0.07)",
+   "accent": "#c05060",
+   "label": "rgba(192,80,96,0.18)",
+   "labelTx": "#e87a8a"
+  },
+  {
+   "border": "rgba(96,144,80,0.45)",
+   "bg": "rgba(96,144,80,0.07)",
+   "accent": "#609050",
+   "label": "rgba(96,144,80,0.18)",
+   "labelTx": "#8ec87a"
+  },
+  {
+   "border": "rgba(160,128,80,0.45)",
+   "bg": "rgba(160,128,80,0.07)",
+   "accent": "#a08050",
+   "label": "rgba(160,128,80,0.18)",
+   "labelTx": "#d4b07a"
+  },
+  {
+   "border": "rgba(80,112,192,0.45)",
+   "bg": "rgba(80,112,192,0.07)",
+   "accent": "#5070c0",
+   "label": "rgba(80,112,192,0.18)",
+   "labelTx": "#7a9ae8"
+  }
+ ],
+ "bp": [
+  {
+   "border": "rgba(96,176,96,0.35)",
+   "badge": "rgba(96,176,96,0.15)",
+   "badgeTx": "#7dd87d",
+   "left": "#60b060"
+  },
+  {
+   "border": "rgba(80,144,192,0.35)",
+   "badge": "rgba(80,144,192,0.15)",
+   "badgeTx": "#7ab8e8",
+   "left": "#5090c0"
+  },
+  {
+   "border": "rgba(201,168,76,0.40)",
+   "badge": "rgba(201,168,76,0.15)",
+   "badgeTx": "#e8c97a",
+   "left": "#c9a84c"
+  },
+  {
+   "border": "rgba(176,96,192,0.35)",
+   "badge": "rgba(176,96,192,0.15)",
+   "badgeTx": "#d88de8",
+   "left": "#b060c0"
+  },
+  {
+   "border": "rgba(192,112,80,0.35)",
+   "badge": "rgba(192,112,80,0.15)",
+   "badgeTx": "#e8a07a",
+   "left": "#c07050"
+  },
+  {
+   "border": "rgba(80,192,176,0.35)",
+   "badge": "rgba(80,192,176,0.15)",
+   "badgeTx": "#7ae8d8",
+   "left": "#50c0b0"
+  },
+  {
+   "border": "rgba(192,80,96,0.35)",
+   "badge": "rgba(192,80,96,0.15)",
+   "badgeTx": "#e87a8a",
+   "left": "#c05060"
+  },
+  {
+   "border": "rgba(96,144,80,0.35)",
+   "badge": "rgba(96,144,80,0.15)",
+   "badgeTx": "#8ec87a",
+   "left": "#609050"
+  },
+  {
+   "border": "rgba(160,128,80,0.35)",
+   "badge": "rgba(160,128,80,0.15)",
+   "badgeTx": "#d4b07a",
+   "left": "#a08050"
+  },
+  {
+   "border": "rgba(80,112,192,0.35)",
+   "badge": "rgba(80,112,192,0.15)",
+   "badgeTx": "#7a9ae8",
+   "left": "#5070c0"
+  }
+ ]
+}

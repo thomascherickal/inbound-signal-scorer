@@ -1,0 +1,412 @@
+[
+ {
+  "id": 1,
+  "key": "linkedin",
+  "name": "LinkedIn Presence & Posting Consistency",
+  "weight": 0.2,
+  "desc": {
+   "fresher": "For a fresher, LinkedIn presence is your substitute for work history. A profile with 3 months of consistent, insightful posts about your learning journey is more impressive to a recruiter than a blank profile with a degree. Start before you graduate.",
+   "professional": "LinkedIn is the world's largest professional discovery platform. Recruiters use it as a search engine. If you're not posting consistently, you don't exist in their search results. 75% of LinkedIn users never post a single piece of content — that 75% is completely invisible to inbound recruitment.",
+   "management": "Senior professionals often neglect LinkedIn because their reputation travels through personal networks. This works until it doesn't. The next generation of decision-makers discovers people through content, not conference handshakes. Your offline reputation needs an online mirror."
+  },
+  "benchmarks": {
+   "fresher": 5,
+   "professional": 6,
+   "management": 5
+  },
+  "diagnostics": [
+   "I have posted at least once in the last 7 days",
+   "I post at least 3 times per week consistently",
+   "My last 5 posts have received at least 10 meaningful comments each",
+   "I have set my LinkedIn primary button to \"Follow\" and configured Creator Tools",
+   "My monthly profile views are trending upward month-on-month",
+   "I have 1,000+ followers (Professional/Management) or 200+ connections (Fresher)"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2,
+    "label": "Invisible",
+    "desc": "No recruiter will find you organically. First action: post today."
+   },
+   {
+    "min": 2.5,
+    "max": 4,
+    "label": "Passive presence",
+    "desc": "Profile exists but generates no inbound signal."
+   },
+   {
+    "min": 4.5,
+    "max": 6,
+    "label": "Emerging",
+    "desc": "Intermittent activity. Occasional recruiter views. Inconsistency is the enemy."
+   },
+   {
+    "min": 6.5,
+    "max": 8,
+    "label": "Visible",
+    "desc": "Regular content, growing reach. Recruiters are landing on your profile."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Magnetic",
+    "desc": "Consistent, high-quality content. Inbound inquiries arriving regularly."
+   }
+  ],
+  "tooltip": "Recruiters spend an average of 7 seconds scanning a LinkedIn profile before deciding whether to contact or pass. Consistency signals that you are active, accessible, and engaged in your domain."
+ },
+ {
+  "id": 2,
+  "key": "brand",
+  "name": "Personal Brand Clarity & Niche Positioning",
+  "weight": 0.18,
+  "desc": {
+   "fresher": "You don't need 10 years of experience to have a niche. You need a clear angle: what do you know about, care about, and want to be known for? \"Computer Science graduate interested in AI\" is not a niche. \"Computer Science graduate who builds and documents open-source LLM tools for non-technical users\" is.",
+   "professional": "Can you complete this sentence in one sentence: \"I help [specific audience] achieve [specific outcome] through [specific method]\"? If you can't, recruiters can't either. Positioning is the difference between being considered for one role and being contacted for five.",
+   "management": "At the management level, positioning is about strategic value, not technical skill. Your niche is the intersection of your industry knowledge, your leadership philosophy, and the specific organisational challenges you solve. If you can't articulate this in two sentences, neither can the recruiters who would otherwise pursue you."
+  },
+  "benchmarks": {
+   "fresher": 6,
+   "professional": 8,
+   "management": 8
+  },
+  "diagnostics": [
+   "I can describe my professional niche in one sentence without hesitating",
+   "My LinkedIn headline, About section, and article bylines all express the same positioning",
+   "Someone outside my field could describe what I do and who I do it for after reading my LinkedIn profile",
+   "I have defined my target audience precisely (not \"companies\" but a specific type of company or role)",
+   "My niche is specific enough that it excludes most people (broad niches serve no one)"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2.5,
+    "label": "Generic",
+    "desc": "Vague positioning. Blends in with thousands of similar resumes."
+   },
+   {
+    "min": 3,
+    "max": 6,
+    "label": "Broad",
+    "desc": "Understands direction but lacks distinct audience/method specification."
+   },
+   {
+    "min": 6.5,
+    "max": 8.5,
+    "label": "Positioned",
+    "desc": "Clear statement and niche. Excels at targeted profile searches."
+   },
+   {
+    "min": 9,
+    "max": 10,
+    "label": "Category King",
+    "desc": "Laser-focused niche. Instantly recognizable strategic authority."
+   }
+  ],
+  "tooltip": "Recruiters search for hyper-specific keywords to solve distinct corporate pain points. Generalists compete on price; niche experts compete on value."
+ },
+ {
+  "id": 3,
+  "key": "portfolio",
+  "name": "Public Portfolio & Proof of Work",
+  "weight": 0.15,
+  "desc": {
+   "fresher": "This is your greatest opportunity. Freshers with a GitHub profile showing 6 months of consistent learning projects have a more powerful proof of work than most professionals with 5 years of experience and nothing public. Build in public from Day 1.",
+   "professional": "What can a recruiter look at besides your resume? Your resume tells them what you claim. Your portfolio shows them what you've actually done. GitHub, published articles, case studies, talks, open-source contributions, deployed products — these are the proof no resume can provide.",
+   "management": "At the management level, proof of work is strategic outputs: articles in industry publications, public talks, case studies from transformations you've led, frameworks you've authored. A blank digital footprint from a senior professional raises a question mark, not a halo."
+  },
+  "benchmarks": {
+   "fresher": 5,
+   "professional": 8,
+   "management": 8
+  },
+  "diagnostics": [
+   "I have an active GitHub profile with pinned repositories (or equivalent portfolio platform)",
+   "I have published at least one long-form article in the last 90 days",
+   "I have at least one publicly accessible case study or project with documented outcomes",
+   "My portfolio proof is findable by searching my name on Google",
+   "My proof of work is directly relevant to my target role (not just broadly technical)",
+   "(Management only) I have at least one piece published in an external industry publication (not just my own blog)"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2,
+    "label": "No Public Proof",
+    "desc": "Recruiters have to take your resume entirely on faith."
+   },
+   {
+    "min": 2.5,
+    "max": 5,
+    "label": "Basic Proof",
+    "desc": "Minimal pins, sparse GitHub green dots, or offline portfolio docs."
+   },
+   {
+    "min": 5.5,
+    "max": 8,
+    "label": "Demonstrated",
+    "desc": "Active GitHub profiles, deployed live projects, and case studies."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Undeniable",
+    "desc": "Rich, discoverable documentation. External industry citations."
+   }
+  ],
+  "tooltip": "In 2026, recruiters view a blank Google search as a critical risk factor. Public portfolios act as trust accelerators that shorten interview cycles."
+ },
+ {
+  "id": 4,
+  "key": "aitools",
+  "name": "AI Tool Fluency",
+  "weight": 0.12,
+  "desc": {
+   "fresher": "The modern AI tool stack — Google Antigravity, NotebookLM, Perplexity.ai, Google AI Studio, and Git/GitHub — is free, available today, and used by fewer than 5% of job seekers. Fluency with these tools is the primary differentiator between professionals who execute and those who intend to.",
+   "professional": "The modern AI tool stack — Google Antigravity, NotebookLM, Perplexity.ai, Google AI Studio, and Git/GitHub — is free, available today, and used by fewer than 5% of job seekers. Fluency with these tools is the primary differentiator between professionals who execute and those who intend to.",
+   "management": "For management-level candidates, AI tool fluency signals strategic relevance. A senior leader who cannot demonstrate working knowledge of current AI tools is increasingly perceived as operating behind the curve, regardless of their domain expertise."
+  },
+  "benchmarks": {
+   "fresher": 6,
+   "professional": 7,
+   "management": 7
+  },
+  "diagnostics": [
+   "I have used NotebookLM to analyse at least one document relevant to my career",
+   "I have used Perplexity.ai for professional research in the last 30 days",
+   "I have used Google AI Studio for content generation or career prep",
+   "I have used Google Antigravity (or any autonomous AI agent) for a task",
+   "I use AI tools as part of my regular professional workflow, not just experimentally",
+   "I can describe the difference between the 5 tools and when to use each"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2.5,
+    "label": "Traditionalist",
+    "desc": "Relying exclusively on generic chat interfaces like basic ChatGPT."
+   },
+   {
+    "min": 3,
+    "max": 5.5,
+    "label": "Experimentalist",
+    "desc": "Occasional play. Little to no structured automation workflow."
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "label": "Augmented",
+    "desc": "Daily productivity is accelerated. Multi-agent flows utilized."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Futurist Tier",
+    "desc": "Fluency in APIs, prompt configurations, and full auto agents."
+   }
+  ],
+  "tooltip": "AI-augmented candidates produce 5x the output of traditional candidates in 1/5th the time. Recruiters search for candidates who can leverage this asymmetry."
+ },
+ {
+  "id": 5,
+  "key": "content",
+  "name": "Content Output Frequency & Quality",
+  "weight": 0.12,
+  "desc": {
+   "fresher": "Learning-in-public is the most powerful content strategy for a fresher. Document what you're building. Share what confused you and how you resolved it. Write about the tools you're mastering. You don't need expertise to have a perspective — you need honesty and specificity.",
+   "professional": "Publishing is not optional in an inbound career system. It is the mechanism through which you become discoverable. Every piece of original, insightful content about your niche is a permanent signal that a recruiter can find months or years after you publish it.",
+   "management": "Quality outweighs quantity at the management level. One deeply researched, industry-specific LinkedIn article that takes a clear position is worth more than 20 generic posts. Weekly publication minimum; daily engagement with target community."
+  },
+  "benchmarks": {
+   "fresher": 5,
+   "professional": 7,
+   "management": 8
+  },
+  "diagnostics": [
+   "I published at least 3 posts on LinkedIn in the last 7 days",
+   "My last 5 posts are original observations from my own experience (not reshared content)",
+   "I have published at least 1 long-form article (800+ words) in the last 30 days",
+   "My content is consistently within my defined niche (not scattered across topics)",
+   "I have a content calendar or publishing schedule I actually follow",
+   "At least one piece of my content has been engaged with by someone I don't know"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2.5,
+    "label": "Silent Observer",
+    "desc": "Lurk only. Zero digital exhaust or signals created."
+   },
+   {
+    "min": 3,
+    "max": 5.5,
+    "label": "Curator",
+    "desc": "Reshare industry news with standard \"Interesting read!\" commentary."
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "label": "Content Creator",
+    "desc": "Regular original insights inside your specified professional niche."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Thought Leader",
+    "desc": "Comprehensive case analyses, distinct templates, and heavy audience reach."
+   }
+  ],
+  "tooltip": "Every post is a passive beacon. The compound effect of 78 consistent posts over 6 months expands profile impressions exponentially."
+ },
+ {
+  "id": 6,
+  "key": "network",
+  "name": "Network Depth & Relationship Equity",
+  "weight": 0.1,
+  "desc": {
+   "fresher": "For freshers, networking feels intimidating and transactional. The Chapter 23 model eliminates both problems: start with people one step ahead of you (not CEOs), deliver value before asking, and build from 5 relationships maintained excellently rather than 500 maintained poorly.",
+   "professional": "The five-step LinkedIn networking sequence converts cold connections into warm advocates in 4–8 weeks — but only if you are consistently delivering value before you ask for anything. How deep is your inner circle?",
+   "management": "At the management level, network depth is often high — but equity may be low. Long-term relationships that haven't been maintained recently are not assets. They are liabilities that take effort to reactivate. Audit your inner circle: when did you last give something genuinely useful to each person?"
+  },
+  "benchmarks": {
+   "fresher": 5,
+   "professional": 7,
+   "management": 8
+  },
+  "diagnostics": [
+   "I can name 5–10 people in my inner circle who would advocate for me unprompted",
+   "I have made a meaningful introduction or delivered value to an inner circle contact in the last 30 days",
+   "I am actively building my middle circle (20–30 contacts with regular interaction)",
+   "I have used the five-step LinkedIn sequence (from Chapter 2) with at least one target company contact",
+   "I have received at least one warm introduction to a relevant professional in the last 90 days"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2,
+    "label": "Transactional",
+    "desc": "Only reach out when you need a job or a direct favor."
+   },
+   {
+    "min": 2.5,
+    "max": 5,
+    "label": "Dormant",
+    "desc": "Many connections but low relational equity or current engagement."
+   },
+   {
+    "min": 5.5,
+    "max": 8,
+    "label": "Connected",
+    "desc": "Active value exchange. 5-10 strong advocates currently warm."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Referral Machine",
+    "desc": "High equity. Inner circle consistently routes opportunities."
+   }
+  ],
+  "tooltip": "80% of jobs are filled before they are posted. Relationship equity is the currency that buys access to those unadvertised conversations."
+ },
+ {
+  "id": 7,
+  "key": "hidden",
+  "name": "Hidden Market Access",
+  "weight": 0.08,
+  "desc": {
+   "fresher": "The hidden job market is the 80% of roles filled before public posting. Access is determined by one variable: how many warm referral paths do you have into your target companies? This pillar scores specifically the depth of your warm access — not the size of your network in general.",
+   "professional": "The hidden job market is the 80% of roles filled before public posting. Access is determined by one variable: how many warm referral paths do you have into your target companies? This pillar scores specifically the depth of your warm access — not the size of your network in general.",
+   "management": "The hidden job market is the 80% of roles filled before public posting. Access is determined by one variable: how many warm referral paths do you have into your target companies? This pillar scores specifically the depth of your warm access — not the size of your network in general."
+  },
+  "benchmarks": {
+   "fresher": 6,
+   "professional": 7,
+   "management": 8
+  },
+  "diagnostics": [
+   "I have identified my top 10 target companies with specific rationale for each",
+   "I have at least one warm contact (not just a LinkedIn connection) inside at least 3 target companies",
+   "I know which teams within my top 3 target companies are currently growing",
+   "I have had a non-application conversation with someone at a target company in the last 60 days",
+   "I have activated at least one warm referral in the last 90 days"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2.5,
+    "label": "Out of Loop",
+    "desc": "Exclusively apply to public job boards. Fighting the ATS lottery."
+   },
+   {
+    "min": 3,
+    "max": 5.5,
+    "label": "Aware",
+    "desc": "Target companies identified, but outreach is reactive and cold."
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "label": "Warm Access",
+    "desc": "Referral paths identified and active dialogue in target companies."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Insider Status",
+    "desc": "Regular alerts from insiders before roles are officially opened."
+   }
+  ],
+  "tooltip": "Public applications represent the highest-friction, lowest-yield path. Inside connections bypass the ATS entirely."
+ },
+ {
+  "id": 8,
+  "key": "thought",
+  "name": "Thought Leadership Signal Strength",
+  "weight": 0.05,
+  "desc": {
+   "fresher": "For freshers, thought leadership means having and sharing a perspective — even an early, uncertain one. \"Here's what I noticed while building X and why I think it matters\" is thought leadership. It doesn't require authority. It requires observation and the courage to share it.",
+   "professional": "Thought leadership is not writing about ideas you've read about. It is taking a clear, specific position on a contested question in your field — and defending it with evidence from your own experience.",
+   "management": "At the management level, thought leadership is table stakes, not a differentiator. The question is not whether you have a perspective but whether anyone outside your immediate professional circle knows what it is. If your ideas exist only in internal meetings, they are invisible."
+  },
+  "benchmarks": {
+   "fresher": 7,
+   "professional": 7,
+   "management": 8
+  },
+  "diagnostics": [
+   "I have a clearly defined professional perspective (not just expertise — a viewpoint on how things should be done)",
+   "I have been cited, quoted, or referenced by someone I don't know in the last 6 months",
+   "I have been invited to contribute (podcast, article, newsletter, panel) because someone found my content",
+   "My content consistently reflects a consistent, distinctive voice — not generic industry commentary",
+   "At least one of my articles or posts has been shared by someone with 5,000+ followers"
+  ],
+  "interpretations": [
+   {
+    "min": 0,
+    "max": 2,
+    "label": "Echo Chamber",
+    "desc": "Repeating generic platitudes. No distinct viewpoints expressed."
+   },
+   {
+    "min": 2.5,
+    "max": 5,
+    "label": "Observer",
+    "desc": "Sharing interesting angles, but hesitant to declare a firm stance."
+   },
+   {
+    "min": 5.5,
+    "max": 8,
+    "label": "Authentic Voice",
+    "desc": "Strong viewpoints supported by clear, hands-on evidence."
+   },
+   {
+    "min": 8.5,
+    "max": 10,
+    "label": "Key Authority",
+    "desc": "Sought-after by outside industry channels for opinions and lectures."
+   }
+  ],
+  "tooltip": "Generalists are interchangeable. Thought leaders dictate terms because their authority makes them a low-risk hire."
+ }
+]
